@@ -6,6 +6,8 @@ load: POSTWORLD
 depend:
   - BlobLib
   - BlobEconomy
+softdepend:
+  - Vault
 authors: [ anjoismysign ]
 commands:
   alternativesaving:
